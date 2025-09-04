@@ -1,1 +1,2 @@
 Versão 1: Adicionar ao arquivo uma linha de conteúdo.
+Versão 2: Adicionar ao arquivo uma linha de conteúdo. Para testar o vesionamento.
