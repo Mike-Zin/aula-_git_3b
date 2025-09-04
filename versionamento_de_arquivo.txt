@@ -1,2 +1,3 @@
 Versão 1: Adicionar ao arquivo uma linha de conteúdo.
 Versão 2: Adicionar ao arquivo uma linha de conteúdo. Para testar o vesionamento.
+Versão 3: Colocando mais uma linha, mas suponha que a mesma seja um erro.
